@@ -1,119 +1,133 @@
 <div align="center">
 
-# Hi, I'm Tinashe Meda 👋
+# Tinashe Meda
+### Software Developer | Web Designer | Full-Stack Developer
 
-### Web Designer & Full-Stack Developer · Websites · Python · Django · React · PHP
+**GitHub:** [@m3da_t](https://github.com/m3da_t) · **Portfolio:** [m3da_t.github.io](https://m3da_t.github.io/) · **Location:** Zimbabwe
 
-**known online as `m3da_t`**
+Building practical, responsive websites, applications, and software tools.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](#)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
-[![Visual Basic](https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#)
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
-
-📍 **Rusape, Zimbabwe** &nbsp;·&nbsp; 💼 **Open to freelance & collaborations** &nbsp;·&nbsp; 🌐 **[tinashe-meda portfolio](https://m3da_t.github.io/)**
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Visual Basic](https://img.shields.io/badge/Visual%20Basic-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/visual-basic/)
 
 </div>
 
 ---
 
-## 🧑‍💻 About me
+## About
 
-I'm **Tinashe Meda**, a full-stack developer from **Rusape, Zimbabwe** who builds **real, shippable products** with **Python, Django, React, PHP, JavaScript and Visual Basic** — from local marketplaces and e-commerce stores to network tools packaged as standalone Windows and Android apps.
+I'm **Tinashe Meda**, a software developer and web designer based in Zimbabwe. I design and build websites, web applications, and software tools, with an interest in creating reliable solutions that address practical needs.
 
-- 🔭 Currently building: **SNI Checker Pro**, **ZimPlug**, and **Meda Market**
-- 🧰 I work across the stack: backend logic, databases, responsive front-ends, and app packaging
-- 💻 Languages & frameworks: **Python · Django · JavaScript · React · PHP · HTML · CSS · Visual Basic (VB.NET)**
-- 🌱 I care about software that works offline, loads fast, and solves local problems
-- 🌐 I also **design and build websites** for businesses, churches, schools, organisations and individuals — websites, online stores and custom web apps
-- 🤝 Open to **freelance projects**, **website builds**, **collaborations**, and **full-stack / Python & Django roles**
-- ⚡ I ship tools for low-bandwidth, real-world use — not just demos
+I work across frontend and backend development, database-driven applications, and desktop and Android software. I value clean, maintainable code, responsive interfaces, and applications that are practical to use.
 
-**Search terms:** Tinashe Meda, m3da_t, website designer Zimbabwe, web developer Rusape, affordable websites Zimbabwe, business website Zimbabwe, e-commerce website Zimbabwe, full-stack developer, Python developer, Django developer, React developer, PHP developer, JavaScript developer, Visual Basic developer, web developer, backend developer, e-commerce marketplace developer, SNI checker, desktop app developer, Android app developer, software developer Rusape Zimbabwe
+- Developing web applications and software tools.
+- Building responsive websites for businesses, schools, churches, organisations, and individuals.
+- Working with backend systems, databases, APIs, and application interfaces.
+- Exploring desktop, Android, and networking-related software.
+- Open to suitable freelance projects and development collaborations.
 
----
+## Languages and technologies
 
-## 🚀 Featured projects
+### Programming languages
+- Python
+- Java
+- Kotlin
+- JavaScript
+- PHP
+- Visual Basic .NET (VB.NET)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Web technologies
+- HTML5
+- CSS3
 
-### 🛰️ [SNI Checker Pro](https://github.com/m3da_t/sni_checker)
-A Django web app packaged as a single-file **Windows `.exe`** and a native **Android `.apk`**. Checks SNI / bug-host lists using HTTP Custom and HTTP Injector payload dialects, plus a classic SNI scanner — with licensing and an admin dashboard.
+### Frameworks and libraries
+- Django
+- React
 
-`Python` `Django` `TLS/TCP` `PyInstaller` `Android`
+### Databases
+- SQLite
+- Django ORM
 
-</td>
-<td width="50%" valign="top">
+### Development tools and platforms
+- Git and GitHub
+- Visual Studio Code
+- REST APIs
+- PyInstaller
+- Android application packaging
 
-### 🛍️ [ZimPlug](https://github.com/m3da_t/zimplug)
-A local marketplace platform with listings, search & filters, lister dashboards, in-app messaging, boosts, and an EcoCash / InnBucks payment workflow — built for low-bandwidth users.
-
-`Python` `Django` `SQLite` `HTML/CSS/JS`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧺 [Meda Market](https://github.com/m3da_t/meda-market)
-An e-commerce store application with a product catalogue, cart, checkout forms, and a full admin back office.
-
-`Python` `Django` `SQLite`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Portfolio website](https://m3da_t.github.io/)
-My personal site — projects, skills and services, built with plain HTML and CSS and hosted on GitHub Pages.
-
-`HTML` `CSS` `GitHub Pages`
-
-</td>
-</tr>
-</table>
+### Areas of interest
+- Full-stack web development
+- Website design and development
+- Database-driven applications
+- Desktop and Android applications
+- Networking and SNI-related tools
 
 ---
 
-## 💼 Work with me
+## Featured projects
 
-I build modern, mobile-friendly websites and apps for businesses, churches, schools, organisations and individuals — **quoted per project, no hidden fees**.
+### SNI Checker Pro
+A software project for checking SNI and host-list entries. The project includes scanner functionality and packaged application builds.
 
-| What I build | Best for |
+**Technologies:** Python, Django, networking libraries, PyInstaller, Android.
+
+[View repository](https://github.com/m3da_t/sni_checker)
+
+### ZimPlug
+A marketplace platform designed around local listings, search, seller dashboards, messaging, and payment-workflow features.
+
+**Technologies:** Python, Django, SQLite, HTML, CSS, JavaScript.
+
+[View repository](https://github.com/m3da_t/zimplug)
+
+### Meda Market
+An e-commerce application featuring a product catalogue, shopping cart, checkout forms, and an administration area.
+
+**Technologies:** Python, Django, SQLite.
+
+[View repository](https://github.com/m3da_t/meda-market)
+
+### Personal portfolio
+A website showcasing my development work and services.
+
+**Technologies:** HTML, CSS, GitHub Pages.
+
+[Visit portfolio](https://m3da_t.github.io/)
+
+---
+
+## Services
+
+I develop digital solutions for individuals and organisations, including:
+
+| Service | Description |
 | --- | --- |
-| **One-page websites** | New businesses, personal brands, portfolios |
-| **Business websites** (up to 6 pages) | Shops, salons, schools, churches, builders, services |
-| **Online stores & marketplaces** | Retailers, vendors, local marketplaces |
-| **Custom web apps & tools** | Booking systems, dashboards, portals, automation |
-| **Fixes, redesigns & SEO setup** | Existing websites that need a refresh or more visibility |
+| Personal and portfolio websites | Professional online profiles and portfolios |
+| Business websites | Responsive websites for businesses and service providers |
+| E-commerce websites | Product catalogues and online-store functionality |
+| Custom web applications | Dashboards, portals, booking systems, and tailored tools |
+| Website maintenance | Updates, improvements, troubleshooting, and redesigns |
 
-**Process:** free chat → clear plan & quote → design & build → launch, Google indexing & support.
+Project scope, delivery time, and pricing are discussed before work begins.
 
-📧 **[medatina27@gmail.com](mailto:medatina27@gmail.com?subject=Website%20project%20inquiry)** &nbsp;·&nbsp; 💬 **Telegram [@m3da_t](https://t.me/m3da_t)** &nbsp;·&nbsp; 🌐 **[Portfolio & packages](https://m3da_t.github.io/#websites)**
+## Development approach
 
----
-
-## 🛠️ Tech stack
-
-| Layer | What I use |
-| --- | --- |
-| **Languages** | Python · JavaScript · PHP · HTML · CSS · Visual Basic (VB.NET) |
-| **Frameworks & libraries** | Django · React |
-| **Databases** | SQLite · Django ORM |
-| **Desktop & mobile** | PyInstaller · Android APK builds |
-| **Networking** | TCP/TLS · SNI · HTTP payload parsing |
-| **Tools** | VS Code · Git & GitHub · REST APIs |
+1. **Understand** — identify the project goals and requirements.
+2. **Plan** — agree on the features, scope, and delivery approach.
+3. **Develop** — build and test the solution.
+4. **Deliver** — prepare the project for deployment and handover.
+5. **Support** — assist with agreed updates and improvements.
 
 ---
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 
@@ -125,21 +139,15 @@ I build modern, mobile-friendly websites and apps for businesses, churches, scho
 
 ---
 
-## 📫 Find me online
+## Contact
+
+- **Email:** [medatina27@gmail.com](mailto:medatina27@gmail.com)
+- **Telegram:** [@m3da_t](https://t.me/m3da_t)
+- **GitHub:** [github.com/m3da_t](https://github.com/m3da_t)
+- **Portfolio:** [m3da_t.github.io](https://m3da_t.github.io/)
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-m3da_t.github.io-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m3da_t.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-m3da_t-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m3da_t)
-[![Telegram](https://img.shields.io/badge/Telegram-%40m3da_t-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/m3da_t)
-[![Email](https://img.shields.io/badge/Email-medatina27%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:medatina27@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-**⭐ If something I built helped you, star it or reach out — I'm always happy to talk Django, networking tools, or building products for local markets.**
+**Thanks for visiting my profile.**
 
 </div>
